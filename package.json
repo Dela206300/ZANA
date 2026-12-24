@@ -1,0 +1,16 @@
+{
+  "name": "zana-business-development",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ZANA global business development intelligence platform",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "openai": "^6.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^49.0.0"
+  }
+}

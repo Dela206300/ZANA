@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ZANA helps businesses discover opportunities, develop clients and grow with business intelligence.">
+  <meta name="theme-color" content="#101d32">
+  <title>ZANA — Know More. Grow Faster.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="ZANA home">
+        <span class="brand-mark">Z</span><span>ZANA</span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span> Overview</button>
+        <button class="nav-item" data-view="agent"><span class="nav-icon">✳</span> Business agent</button>
+        <button class="nav-item" data-view="strategy"><span class="nav-icon">⌁</span> Growth strategy</button>
+        <button class="nav-item" data-view="outreach"><span class="nav-icon">↗</span> Sales outreach</button>
+        <button class="nav-item" data-view="research"><span class="nav-icon">⌕</span> Market research</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="live-dot"></span><div><strong>Intelligence workspace</strong><small>Built for business growth</small></div></div>
+        <div class="user-chip"><div class="avatar">Z</div><div><strong>Workspace</strong><small>Free preview</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">Z</span><b>ZANA</b></div>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Overview</strong></div>
+        <div class="top-actions"><span class="status-pill"><i id="status-dot"></i><span id="status-text">Checking agent</span></span><button class="avatar small" title="Workspace">Z</button></div>
+      </header>
+
+      <section class="view active" id="view-overview">
+        <div class="welcome-row">
+          <div><div class="eyebrow">BUSINESS DEVELOPMENT INTELLIGENCE</div><h1>Turn opportunity<br><em>into momentum.</em></h1><p class="intro">A sharper way to find customers, understand markets and build your next growth move.</p></div>
+          <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">Z</div><span class="orbit-dot dot-a"></span><span class="orbit-dot dot-b"></span></div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-label">YOUR NEXT MOVE</span><strong>Find your market</strong><small>Start with a focused growth brief</small><span class="stat-symbol">◎</span></article>
+          <article class="stat-card"><span class="stat-label">INTELLIGENCE</span><strong>Evidence-led</strong><small>Separate verified facts from assumptions</small><span class="stat-symbol">⌁</span></article>
+          <article class="stat-card"><span class="stat-label">WORKFLOW</span><strong>Human-approved</strong><small>You approve outreach before sending</small><span class="stat-symbol">↗</span></article>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">START BUILDING</div><h2>What do you want to achieve?</h2></div><span class="muted">Choose a starting point</span></div>
+        <div class="action-grid">
+          <button class="action-card" data-open="strategy"><span class="action-icon gold">⌁</span><strong>Build a growth strategy</strong><small>Define target markets, ideal clients and a practical action plan.</small><span class="card-arrow">↗</span></button>
+          <button class="action-card" data-open="outreach"><span class="action-icon blue">✉</span><strong>Prepare sales outreach</strong><small>Create tailored first-contact emails and follow-up messages.</small><span class="card-arrow">↗</span></button>
+          <button class="action-card" data-open="research"><span class="action-icon purple">⌕</span><strong>Analyse a market</strong><small>Structure market research, competitor questions and entry risks.</small><span class="card-arrow">↗</span></button>
+          <button class="action-card" data-open="agent"><span class="action-icon green">✳</span><strong>Ask the ZANA agent</strong><small>Work through a business development challenge step by step.</small><span class="card-arrow">↗</span></button>
+        </div>
+        <div class="notice"><span>i</span><p><strong>Built for credible decisions.</strong> ZANA does not invent leads, tender notices, deadlines or market statistics. Live discovery requires connected, verifiable data sources.</p></div>
+      </section>
+
+      <section class="view" id="view-agent">
+        <div class="page-head"><div class="eyebrow">YOUR BUSINESS DEVELOPMENT PARTNER</div><h1>Ask ZANA.</h1><p>Describe your goal. Get a structured, practical next step.</p></div>
+        <div class="workspace-card">
+          <div class="agent-intro"><div class="agent-avatar">Z</div><div><strong>ZANA Business Agent</strong><small><span class="live-dot"></span> Ready to assist when API is connected</small></div></div>
+          <label for="agent-prompt">What would you like to achieve?</label>
+          <textarea id="agent-prompt" rows="5" placeholder="Example: I run a consulting company in Kenya and want to win more international development contracts. Help me identify the best client segments and a 90-day business development plan."></textarea>
+          <div class="prompt-chips"><button class="chip" data-prompt="Create a 90-day business development plan for my company.">90-day growth plan</button><button class="chip" data-prompt="Define my ideal customer profile and target buyer roles.">Ideal customer profile</button><button class="chip" data-prompt="Build a practical market-entry strategy for a new country.">Market entry</button></div>
+          <div class="form-footer"><span class="muted">Do not include passwords or confidential client data.</span><button class="primary-btn" id="run-agent">Run ZANA agent <span>↗</span></button></div>
+        </div>
+        <div class="result-panel hidden" id="agent-result"><div class="result-title"><span>✳</span><div><strong>ZANA analysis</strong><small>Review the recommendations before acting</small></div><button class="copy-btn" data-copy="agent-output">Copy</button></div><pre id="agent-output"></pre></div>
+      </section>
+
+      <section class="view" id="view-strategy">
+        <div class="page-head"><div class="eyebrow">GROWTH PLANNING</div><h1>Build your strategy.</h1><p>Give ZANA the essentials. It will create a focused business development plan.</p></div>
+        <div class="workspace-card">
+          <div class="form-grid">
+            <div class="field full"><label for="s-company">Company / organisation</label><input id="s-company" placeholder="e.g. Northstar Advisory"></div>
+            <div class="field"><label for="s-industry">Industry</label><input id="s-industry" placeholder="e.g. Management consulting"></div>
+            <div class="field"><label for="s-country">Base country</label><input id="s-country" placeholder="e.g. Ethiopia"></div>
+            <div class="field"><label for="s-market">Target market</label><input id="s-market" placeholder="e.g. East Africa and GCC"></div>
+            <div class="field"><label for="s-goal">Primary growth goal</label><select id="s-goal"><option>Win new clients</option><option>Enter a new market</option><option>Win tenders and contracts</option><option>Build strategic partnerships</option><option>Increase revenue</option></select></div>
+            <div class="field full"><label for="s-offer">Products / services and competitive strengths</label><textarea id="s-offer" rows="3" placeholder="Describe what you sell, who you serve and what makes your company different."></textarea></div>
+          </div>
+          <div class="form-footer"><span class="muted">Specific inputs produce more useful recommendations.</span><button class="primary-btn" id="run-strategy">Generate strategy ↗</button></div>
+        </div>
+        <div class="result-panel hidden" id="strategy-result"><div class="result-title"><span>⌁</span><div><strong>Growth strategy</strong><small>Draft for review</small></div><button class="copy-btn" data-copy="strategy-output">Copy</button></div><pre id="strategy-output"></pre></div>
+      </section>
+
+      <section class="view" id="view-outreach">
+        <div class="page-head"><div class="eyebrow">CLIENT ACQUISITION</div><h1>Start a conversation.</h1><p>Prepare relevant, professional outreach. ZANA never sends messages without your approval.</p></div>
+        <div class="workspace-card">
+          <div class="form-grid">
+            <div class="field"><label for="o-company">Your company</label><input id="o-company" placeholder="Your company name"></div>
+            <div class="field"><label for="o-recipient">Recipient / organisation</label><input id="o-recipient" placeholder="Company or contact name"></div>
+            <div class="field"><label for="o-service">What are you offering?</label><input id="o-service" placeholder="Your service or product"></div>
+            <div class="field"><label for="o-purpose">Purpose</label><select id="o-purpose"><option>Request an introductory meeting</option><option>Introduce services</option><option>Explore a partnership</option><option>Follow up after a meeting</option><option>Respond to an opportunity</option></select></div>
+            <div class="field full"><label for="o-context">Relevant context</label><textarea id="o-context" rows="3" placeholder="Why is this organisation relevant? Include only facts you can verify."></textarea></div>
+          </div>
+          <div class="form-footer"><span class="muted">Personalise and verify before sending.</span><button class="primary-btn" id="run-outreach">Draft outreach ↗</button></div>
+        </div>
+        <div class="result-panel hidden" id="outreach-result"><div class="result-title"><span>✉</span><div><strong>Outreach draft</strong><small>Not sent — approval required</small></div><button class="copy-btn" data-copy="outreach-output">Copy</button></div><pre id="outreach-output"></pre></div>
+      </section>
+
+      <section class="view" id="view-research">
+        <div class="page-head"><div class="eyebrow">MARKET INTELLIGENCE</div><h1>Understand the landscape.</h1><p>Structure a market assessment and identify the evidence you need before investing.</p></div>
+        <div class="workspace-card">
+          <div class="form-grid">
+            <div class="field"><label for="r-industry">Industry / sector</label><input id="r-industry" placeholder="e.g. Renewable energy"></div>
+            <div class="field"><label for="r-country">Country / region</label><input id="r-country" placeholder="e.g. Ethiopia and Kenya"></div>
+            <div class="field"><label for="r-company">Your company / offer</label><input id="r-company" placeholder="What do you offer?"></div>
+            <div class="field"><label for="r-purpose">Research objective</label><select id="r-purpose"><option>Assess market entry</option><option>Understand competitors</option><option>Identify customer segments</option><option>Assess partnership opportunities</option><option>Build a market positioning strategy</option></select></div>
+            <div class="field full"><label for="r-context">What do you already know?</label><textarea id="r-context" rows="3" placeholder="Add context, assumptions or specific questions."></textarea></div>
+          </div>
+          <div class="form-footer"><span class="muted">The agent will flag information that needs external verification.</span><button class="primary-btn" id="run-research">Analyse market ↗</button></div>
+        </div>
+        <div class="result-panel hidden" id="research-result"><div class="result-title"><span>⌕</span><div><strong>Market assessment</strong><small>Research framework and recommendations</small></div><button class="copy-btn" data-copy="research-output">Copy</button></div><pre id="research-output"></pre></div>
+      </section>
+      <footer class="footer"><span>© 2026 ZANA</span><span>Know More. Grow Faster.</span><span>Independent business intelligence workspace</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/public/app.js"></script>
+</body>
+</html>
